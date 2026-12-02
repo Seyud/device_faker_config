@@ -11213,6 +11213,11 @@ characteristics = "tablet"
 manufacturer = "Xiaomi"
 brand = "Xiaomi"
 model = "23046RP50C"
+device = "pipa"
+product = "pipa"
+name = "pipa"
+force_denylist_unmount = true
+marketname = "Xiaomi Pad 6"
 author = "GitHub@Seyud"
 description = "QQ 平板模式"
 
