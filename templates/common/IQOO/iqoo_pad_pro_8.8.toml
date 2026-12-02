@@ -1,0 +1,11 @@
+[templates."iQOO Pad Pro 8.8"]
+manufacturer = "vivo"
+brand = "iQOO"
+model = "iPA2693"
+device = "DPD2653"
+product = "DPD2653"
+name = "DPD2653"
+marketname = "iQOO Pad Pro 8.8"
+characteristics = "tablet"
+force_denylist_unmount = true
+author = "GitHub@JokerQi666"
