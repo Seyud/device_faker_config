@@ -1,0 +1,11 @@
+[templates."iPad mini A20 Pro"]
+manufacturer = "Apple"
+brand = "Apple"
+model = "A3597"
+device = "iPad19,2"
+product = "iPad19,2"
+name = "iPad19,2"
+marketname = "iPad mini A20 Pro"
+characteristics = "tablet"
+force_denylist_unmount = true
+author = "GitHub@JokerQi666"

@@ -2,7 +2,7 @@
 # 内容 = templates/**/*.toml 按路径排序后的机械拼接（表头换成文件名，字段逐字保留）。
 # WebUI 在线模板库拉这一个文件即可拿到全部模板（替代逐文件 700+ 次请求）。
 schema_version = 1
-count = 911
+count = 914
 
 # templates/common/APPLE/apple_watch_1.toml · Apple Watch 1
 [templates."apple_watch_1"]
@@ -646,6 +646,19 @@ product = "iPad16,2"
 fingerprint = ""
 name = "iPad16,2"
 marketname = "iPad mini(A17 Pro)"
+characteristics = "tablet"
+force_denylist_unmount = true
+author = "GitHub@JokerQi666"
+
+# templates/common/APPLE/ipad_mini_a20_pro.toml · iPad mini A20 Pro
+[templates."ipad_mini_a20_pro"]
+manufacturer = "Apple"
+brand = "Apple"
+model = "A3597"
+device = "iPad19,2"
+product = "iPad19,2"
+name = "iPad19,2"
+marketname = "iPad mini A20 Pro"
 characteristics = "tablet"
 force_denylist_unmount = true
 author = "GitHub@JokerQi666"
@@ -2968,6 +2981,17 @@ author = "GitHub@JokerQi666"
  name = "Halos"
  marketname = "HUAWEI Mate 90"
  author = "GitHub@JokerQi666"
+
+# templates/common/HUAWEI/huawei_mate_90_air.toml · HUAWEI Mate 90 Air
+[templates."huawei_mate_90_air"]
+manufacturer = "HUAWEI"
+brand = "HUAWEI"
+model = "SUP-AL91"
+device = "Superman"
+product = "Superman"
+name = "Superman"
+marketname = "HUAWEI Mate 90 Air"
+author = "GitHub@JokerQi666"
 
 # templates/common/HUAWEI/huawei_mate_90_pro.toml · HUAWEI Mate 90 Pro
 [templates."huawei_mate_90_pro"]
@@ -5411,6 +5435,19 @@ product = "DPD2305"
 name = "DPD2305"
 marketname = "iQOO Pad Air"
 fingerprint = ""
+characteristics = "tablet"
+force_denylist_unmount = true
+author = "GitHub@JokerQi666"
+
+# templates/common/IQOO/iqoo_pad_pro_8.8.toml · iQOO Pad Pro 8.8
+[templates."iqoo_pad_pro_8.8"]
+manufacturer = "vivo"
+brand = "iQOO"
+model = "iPA2693"
+device = "DPD2653"
+product = "DPD2653"
+name = "DPD2653"
+marketname = "iQOO Pad Pro 8.8"
 characteristics = "tablet"
 force_denylist_unmount = true
 author = "GitHub@JokerQi666"
@@ -11254,7 +11291,12 @@ mode = "full"
 characteristics = "tablet"
 manufacturer = "Xiaomi"
 brand = "Xiaomi"
-model = "23046RP50C"
+model = "23043RP34C"
+device = "pipa"
+product = "pipa"
+name = "pipa"
+force_denylist_unmount = true
+marketname = "Xiaomi Pad 6"
 author = "GitHub@Seyud"
 description = "QQ 平板模式"
 
