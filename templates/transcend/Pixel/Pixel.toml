@@ -1,0 +1,13 @@
+[templates.Pixel]
+version = "v1.0.0"
+version_code = 20261206
+author = "yarbtu"
+description = "解锁谷歌相册无限容量"
+packages = [ "com.google.android.apps.photos", "com.android.vending", "com.google.android.gms" ]
+manufacturer = "Google"
+brand = "Google"
+model = "Pixel"
+device = "sailfish"
+product = []
+fingerprint = []
+name = "sailfish"
