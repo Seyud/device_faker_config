@@ -2,7 +2,7 @@
 version = "v1.0.0"
 version_code = 20261206
 author = "yarbtu"
-description = "解锁谷歌相册无限容量"
+description = "让Google相册上传到云端的照片不再占用云盘空间"
 packages = [ "com.google.android.apps.photos", "com.android.vending", "com.google.android.gms" ]
 manufacturer = "Google"
 brand = "Google"
