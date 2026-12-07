@@ -2,7 +2,7 @@
 # 内容 = templates/**/*.toml 按路径排序后的机械拼接（表头换成文件名，字段逐字保留）。
 # WebUI 在线模板库拉这一个文件即可拿到全部模板（替代逐文件 700+ 次请求）。
 schema_version = 1
-count = 914
+count = 915
 
 # templates/common/APPLE/apple_watch_1.toml · Apple Watch 1
 [templates."apple_watch_1"]
@@ -11242,6 +11242,21 @@ characteristics = "tablet,nosdcard"
 force_denylist_unmount = true
 author = "GitHub@Seyud"
 description = "拼多多 / 企业微信 平板模式"
+
+# templates/transcend/Pixel/Pixel.toml · Pixel
+[templates."Pixel"]
+version = "v1.0.0"
+version_code = 20261206
+author = "yarbtu"
+description = "让Google相册上传到云端的照片不再占用云盘空间"
+packages = [ "com.google.android.apps.photos", "com.android.vending", "com.google.android.gms" ]
+manufacturer = "Google"
+brand = "Google"
+model = "Pixel"
+device = "sailfish"
+product = []
+fingerprint = []
+name = "sailfish"
 
 # templates/transcend/Pixel/pixel_6a_pif.toml · pixel_6a_pif
 [templates."pixel_6a_pif"]
