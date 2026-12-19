@@ -2,7 +2,7 @@
 # 内容 = templates/**/*.toml 按路径排序后的机械拼接（表头换成文件名，字段逐字保留）。
 # WebUI 在线模板库拉这一个文件即可拿到全部模板（替代逐文件 700+ 次请求）。
 schema_version = 1
-count = 916
+count = 917
 
 # templates/common/APPLE/apple_watch_1.toml · Apple Watch 1
 [templates."apple_watch_1"]
@@ -8540,6 +8540,19 @@ product = "flute"
 name = "flute"
 marketname = "REDMI Pad 2 Pro"
 fingerprint = " "
+characteristics = "tablet"
+force_denylist_unmount = true
+author = "GitHub@JokerQi666"
+
+# templates/common/REDMI/redmi_pad_3.toml · REDMI Pad 3
+[templates."redmi_pad_3"]
+manufacturer = "Xiaomi"
+brand = "REDMI"
+model = "M887FA"
+device = "taiko"
+product = "taiko"
+name = "taiko"
+marketname = "REDMI Pad 3"
 characteristics = "tablet"
 force_denylist_unmount = true
 author = "GitHub@JokerQi666"
