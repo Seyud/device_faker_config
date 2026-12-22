@@ -2,7 +2,7 @@
 # 内容 = templates/**/*.toml 按路径排序后的机械拼接（表头换成文件名，字段逐字保留）。
 # WebUI 在线模板库拉这一个文件即可拿到全部模板（替代逐文件 700+ 次请求）。
 schema_version = 1
-count = 918
+count = 919
 
 # templates/common/APPLE/apple_watch_1.toml · Apple Watch 1
 [templates."apple_watch_1"]
@@ -8372,6 +8372,18 @@ product = "mist"
 fingerprint = ""
 name = "mist"
 marketname = "REDMI Note 18"
+author = "GitHub@JokerQi666"
+
+# templates/common/REDMI/redmi_note_18_pro.toml · REDMI Note 18 Pro
+[templates."redmi_note_18_pro"]
+manufacturer = "Xiaomi"
+brand = "REDMI"
+model = "M540BF"
+device = "zadar"
+product = "zadar"
+fingerprint = ""
+name = "zadar"
+marketname = "REDMI Note 18 Pro"
 author = "GitHub@JokerQi666"
 
 # templates/common/REDMI/redmi_note_1s.toml · Redmi Note 1S
