@@ -1,0 +1,10 @@
+[templates."REDMI Note 18"]
+manufacturer = "Xiaomi"
+brand = "REDMI"
+model = "M077CE"
+device = "mist_r"
+product = "mist_r"
+fingerprint = ""
+name = "mist_r"
+marketname = "REDMI Note 18"
+author = "GitHub@JokerQi666"
